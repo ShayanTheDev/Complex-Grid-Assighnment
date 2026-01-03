@@ -1,0 +1,177 @@
+body {
+    margin: 0%;
+    padding: 0%;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: auto auto auto auto auto auto auto;
+    gap: 10px;
+    height: 100vh;
+    padding: 10px;
+
+}
+
+.box {
+    border: 0.5px solid black;
+}
+
+.box1 {
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 1;
+    grid-row-end: 4;
+    background-color: seagreen;
+}
+
+.box2 {
+    grid-column-start: 2;
+    grid-column-end: 3;
+    background-color: brown;
+}
+
+.box3 {
+    grid-column-start: 3;
+    grid-column-end: 4;
+    background-color: purple;
+}
+
+.box4 {
+    grid-column-start: 4;
+    grid-column-end: 5;
+    background-color: skyblue;
+}
+
+.box5 {
+    grid-column-start: 5;
+    grid-column-end: 8;
+    background-color: greenyellow;
+}
+
+.box6 {
+    grid-column-start: 2;
+    grid-column-end: 3;
+    background-color: red;
+}
+
+.box7 {
+    grid-column-start: 3;
+    grid-column-end: 4;
+    background-color: burlywood;
+}
+
+.box8 {
+    grid-column-start: 4;
+    grid-column-end: 5;
+    grid-row-start: 2;
+    grid-row-end: 4;
+    background-color: orange;
+}
+
+.box9 {
+    grid-column-start: 5;
+    grid-column-end: 6;
+    grid-row-start: 2;
+    grid-row-end: 4;
+    background-color: darkkhaki;
+}
+
+.box10 {
+    grid-column-start: 1;
+    grid-column-end: 3;
+    background-color: skyblue;
+}
+
+.box11 {
+    grid-column-start: 3;
+    grid-column-end: 4;
+    background-color: greenyellow;
+}
+
+.box12 {
+    grid-column-start: 4;
+    grid-column-end: 5;
+    grid-row-start: 4;
+    grid-row-end: 6;
+    background-color: blue;
+}
+
+.box13 {
+    grid-column-start: 5;
+    grid-column-end: 7;
+    background-color: darkgoldenrod;
+}
+
+.box14 {
+    grid-column-start: 7;
+    grid-column-end: 8;
+    background-color: cadetblue;
+}
+
+.box15 {
+    grid-column-start: 1;
+    grid-column-end: 2;
+    background-color: plum;
+}
+
+.box16 {
+    grid-column-start: 2;
+    grid-column-end: 3;
+    background-color: grey;
+}
+
+.box17 {
+    grid-column-start: 3;
+    grid-column-end: 4;
+    background-color: cyan;
+}
+
+.box18 {
+    grid-column-start: 5;
+    grid-column-end: 6;
+    background-color: yellow;
+}
+
+.box19 {
+    grid-column-start: 6;
+    grid-column-end: 7;
+    background-color: coral;
+}
+
+.box20 {
+    grid-column-start: 7;
+    grid-column-end: 8;
+    grid-row-start: 5;
+    grid-row-end: 7;
+    background-color: dodgerblue;
+}
+
+.box21 {
+    grid-column-start: 1;
+    grid-column-end: 2;
+    background-color: indianred;
+}
+
+.box22 {
+    grid-column-start: 2;
+    grid-column-end: 3;
+    background-color: azure;
+}
+
+.box23 {
+    grid-column-start: 3;
+    grid-column-end: 4;
+    background-color: midnightblue;
+}
+
+.box24 {
+    grid-column-start: 4;
+    grid-column-end: 6;
+    background-color: lightcoral;
+}
+
+.box25 {
+    grid-column-start: 6;
+    grid-column-end: 7;
+    background-color: orange;
+}
